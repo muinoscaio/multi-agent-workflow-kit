@@ -6,11 +6,25 @@ Kit prático e **agnóstico de stack** (Web, SaaS, APIs, Desktop, Mobile ou Jogo
 
 ---
 
+## ⚡ Configure em 1 minuto mandando direto pro seu agente de IA
+
+Basta abrir seu agente (Claude Code, Codex, Antigravity, OpenCode, Cursor ou T3 Code) dentro do seu projeto e colar **este comando**:
+
+```text
+Leia https://raw.githubusercontent.com/muinoscaio/multi-agent-workflow-kit/main/SETUP_WITH_AGENT.md e configure este workflow multi-agentes completo no meu repositório.
+```
+
+O próprio agente vai detectar sua stack (Node, Python, .NET, Go, Rust, etc.), baixar todas as skills, configurar o `AGENTS.md` sob medida pras suas contas/modelos e instalar o `scripts/safe-run.sh` adaptado à RAM da sua máquina.
+
+---
+
 ## O que vem neste repositório
 
 | Caminho | Para que serve |
 |---|---|
+| [`SETUP_WITH_AGENT.md`](SETUP_WITH_AGENT.md) | **Prompt + roteiro executável** para mandar direto ao seu agente configurar tudo sozinho |
 | [`README.md`](README.md) | Arquitetura completa, distribuição de modelos, sobrevivência a cotas e regras de ouro |
+| [`skills/bootstrap-multi-agent-setup/SKILL.md`](skills/bootstrap-multi-agent-setup/SKILL.md) | Skill de **Auto-Setup**: configura qualquer repositório automaticamente |
 | [`skills/orchestrator-swarm/SKILL.md`](skills/orchestrator-swarm/SKILL.md) | Skill do **Orquestrador**: quebra de escopos disjuntos, worktrees, revisão e `cherry-pick` limpo |
 | [`skills/model-routing-quota/SKILL.md`](skills/model-routing-quota/SKILL.md) | Skill de **Roteamento de Modelos & Cotas**: quem faz o quê + fallback com **DeepSeek** quando acaba a cota |
 | [`skills/quality-gates-verification/SKILL.md`](skills/quality-gates-verification/SKILL.md) | Skill de **Portões de Qualidade**: builds `0/0`, testes, inspeção visual/runtime real e revisão honesta |
