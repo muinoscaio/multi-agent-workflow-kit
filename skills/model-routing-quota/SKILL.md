@@ -1,6 +1,6 @@
 ---
 name: model-routing-quota
-description: Distribui tarefas entre múltiplos modelos de IA (Gemini, Claude Opus, GPT/Codex, Claude Cloud/Duet e DeepSeek V4.1 Flash) conforme a complexidade e gerencia limites de cota sem parar o projeto. Use ao planejar ondas multi-modelo ou ao lidar com rate limits.
+description: "Distribui tarefas entre múltiplos modelos de IA (Gemini, Claude Opus, GPT/Codex, Claude Cloud/Duet e DeepSeek V4.1 Flash) conforme a complexidade e gerencia limites de cota sem parar o projeto. Use ao planejar ondas multi-modelo ou ao lidar com rate limits."
 ---
 
 # Model Routing & Quota Survival

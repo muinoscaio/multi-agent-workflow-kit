@@ -1,6 +1,6 @@
 ---
 name: disjoint-worktree-worker
-description: Define a disciplina operacional de um agente worker em git worktree isolada: respeitar escopo estrito de arquivos, usar staging temporário limpo, preservar quebras de linha/encoding e entregar commits prontos para cherry-pick. Use em qualquer subagente implementador.
+description: "Define a disciplina operacional de um agente worker em git worktree isolada: respeitar escopo estrito de arquivos, usar staging temporário limpo, preservar quebras de linha/encoding e entregar commits prontos para cherry-pick. Use em qualquer subagente implementador."
 ---
 
 # Disjoint Worktree Worker

@@ -1,6 +1,6 @@
 ---
 name: orchestrator-swarm
-description: Coordena múltiplos agentes de IA em ondas paralelas usando git worktrees isoladas, escopos disjuntos por arquivo, revisão baseada em evidência e integração limpa via cherry-pick na main. Use quando o projeto exigir várias frentes simultâneas sem conflitos de merge.
+description: "Coordena múltiplos agentes de IA em ondas paralelas usando git worktrees isoladas, escopos disjuntos por arquivo, revisão baseada em evidência e integração limpa via cherry-pick na main. Use quando o projeto exigir várias frentes simultâneas sem conflitos de merge."
 ---
 
 # Orchestrator Swarm — Coordenação de Múltiplos Agentes

@@ -1,6 +1,6 @@
 ---
 name: linux-resource-guard
-description: Protege máquinas Linux (especialmente 16 GB RAM) contra OOM, travamentos e invasão de tela ao rodar vários agentes de IA em paralelo usando flock, systemd-run --user --scope e displays virtuais isolados. Use sempre que executar builds, testes ou apps gráficos com múltiplos agentes.
+description: "Protege máquinas Linux (especialmente 16 GB RAM) contra OOM, travamentos e invasão de tela ao rodar vários agentes de IA em paralelo usando flock, systemd-run --user --scope e displays virtuais isolados. Use sempre que executar builds, testes ou apps gráficos com múltiplos agentes."
 ---
 
 # Linux Resource Guard (16 GB RAM sem OOM)

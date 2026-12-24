@@ -1,6 +1,6 @@
 ---
 name: bootstrap-multi-agent-setup
-description: Instala e configura automaticamente o workflow multi-agentes completo (orquestrador, worktrees, roteamento de modelos/cotas, portões de qualidade, safe-run.sh e AGENTS.md personalizado) em qualquer repositório. Use quando o usuário pedir para configurar o workflow no projeto dele.
+description: "Instala e configura automaticamente o workflow multi-agentes completo (orquestrador, worktrees, roteamento de modelos/cotas, portões de qualidade, safe-run.sh e AGENTS.md personalizado) em qualquer repositório. Use quando o usuário pedir para configurar o workflow no projeto dele."
 ---
 
 # Bootstrap Multi-Agent Setup

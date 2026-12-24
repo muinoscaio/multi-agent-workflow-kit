@@ -1,6 +1,6 @@
 ---
 name: quality-gates-verification
-description: Impõe portões objetivos de qualidade antes de aceitar qualquer entrega de agente (compilação 0/0, testes comparados com a base, auditoria de memória/runtime e inspeção visual real). Use antes de aprovar commits ou integrar branches na main.
+description: "Impõe portões objetivos de qualidade antes de aceitar qualquer entrega de agente (compilação 0/0, testes comparados com a base, auditoria de memória/runtime e inspeção visual real). Use antes de aprovar commits ou integrar branches na main."
 ---
 
 # Quality Gates & Verification
